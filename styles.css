@@ -1,0 +1,412 @@
+:root {
+  --vino: #6A1B1B;
+  --vino-oscuro: #4A1212;
+  --beige: #F5F1EB;
+  --negro: #111111;
+  --dorado: #C8A45C;
+  --gris: #555555;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: hsl(40, 16%, 96%);
+  font-family: 'Arial', sans-serif;
+  padding-top: 90px;
+  margin: 0;
+}
+
+/* FONDOS ESPECÍFICOS POR PÁGINA */
+body.bg-contacto {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80') center/cover no-repeat fixed;
+}
+
+body.bg-menu {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1490818387583-1baba5e638af?q=80') center/cover no-repeat fixed;
+}
+
+body.bg-reservas {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80') center/cover no-repeat fixed;
+  padding-top: 80px;
+}
+
+body.bg-login {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?q=80') center/cover no-repeat fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  padding-top: 0;
+}
+
+/* HEADER Y NAVEGACIÓN */
+header {
+  background: rgba(17,17,17,0.9);
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.4rem;
+  color: white;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.logo span {
+  font-size: 0.7rem;
+  display: block;
+  font-weight: normal;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+nav a.active, nav a:hover {
+  color: var(--dorado);
+}
+
+.btn-login {
+  border: 1px solid var(--dorado);
+  padding: 8px 20px;
+  border-radius: 4px;
+  color: var(--dorado);
+  background: transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background: var(--dorado);
+  color: var(--negro);
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  background: url('https://cdn.thespaces.com/wp-content/uploads/2018/03/lavventura-restaurant-millimeter-arkitekter-interiors-restaurants-bars-sweden-stockholm_3-1536x864.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--vino);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--vino-oscuro);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--negro);
+}
+
+/* SECCIONES Y CONTENIDOS */
+.section {
+  padding: 80px 5%;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.historia-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.historia-texto {
+  flex: 1;
+}
+
+.historia-img {
+  flex: 1;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+/* FORMULARIOS Y ESTILOS :FOCUS */
+.form-container {
+  max-width: 500px;
+  margin: 120px auto 40px;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ESTILOS DE FOCO NATIVO Y VISUAL (:FOCUS) */
+input:focus, 
+select:focus, 
+textarea:focus {
+  outline: none;
+  border-color: var(--vino);
+  box-shadow: 0 0 6px rgba(106, 27, 27, 0.4);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* ESTRUCTURA MENÚ */
+.cuadro-menu {
+  background: #fffdf9;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 50px 40px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  border: 3px solid var(--dorado);
+}
+
+.cuadro-menu h2 {
+  text-align: center;
+  color: var(--vino);
+  margin-bottom: 10px;
+  font-size: 2.8rem;
+  font-family: 'Georgia', serif;
+}
+
+.cuadro-menu h2:after {
+  content: "🍝";
+  display: block;
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+.menu-filtros {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 30px 0 40px;
+  flex-wrap: wrap;
+}
+
+.menu-filtros button {
+  padding: 8px 18px;
+  border: 2px solid var(--vino);
+  background: white;
+  color: var(--vino);
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.menu-filtros button.active, 
+.menu-filtros button:hover {
+  background: var(--vino);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.menu-item {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-item-info {
+  padding: 20px;
+}
+
+.menu-item-info h3 {
+  color: var(--vino);
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.precio {
+  color: var(--dorado);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+/* ESTRUCTURA CONTACTO */
+.cuadro-contacto {
+  background: white;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.cuadro-contacto h2 {
+  text-align: center;
+  color: var(--vino);
+  margin-bottom: 30px;
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.info-item {
+  margin: 15px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.mapa {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--vino-oscuro);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer.footer-fixed {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  margin-top: 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width: 900px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 768px) {
+  .contacto-grid {
+    grid-template-columns: 1fr;
+  }
+  .cuadro-contacto {
+    padding: 20px;
+    margin: 20px;
+  }
+  nav {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+@media(max-width: 600px) {
+  .cuadro-menu {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+  .menu-filtros button {
+    padding: 7px 14px;
+    font-size: 0.8rem;
+  }
+}

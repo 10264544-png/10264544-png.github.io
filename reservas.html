@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservas - La Trattoria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-reservas">
+  <header>
+    <div class="logo">La Trattoria <span>ITALIANA</span></div>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="menu.html">MENÚ</a>
+      <a href="reservas.html" class="active">RESERVAS</a>
+      <a href="contacto.html">CONTACTO</a>
+    </nav>
+    <a href="login.html" class="btn-login">LOGIN</a>
+  </header>
+
+  <main class="form-container">
+    <h2>HAZ TU RESERVA</h2>
+    <p style="text-align:center; margin-bottom:20px;">Completa el formulario y asegura tu mesa.</p>
+    
+    <form action="#" method="POST" id="reservaForm">
+      <div class="form-group">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+      </div>
+      <div class="form-group">
+        <label for="personas">Número de personas</label>
+        <input type="number" id="personas" name="personas" value="2" min="1" max="20" required>
+      </div>
+      <div class="form-group">
+        <label for="fecha">Fecha</label>
+        <input type="date" id="fecha" name="fecha" required>
+      </div>
+      <div class="form-group">
+        <label for="hora">Hora</label>
+        <input type="time" id="hora" name="hora" required>
+      </div>
+      <div class="form-group">
+        <label for="zona">Zona / Área</label>
+        <select id="zona" name="zona" required>
+          <option value="">-- Selecciona una zona --</option>
+          <option value="terraza">🌿 Terraza - Vista al jardín</option>
+          <option value="salon">🍝 Salón Principal - Ambiente familiar</option>
+          <option value="vip">🍷 Área VIP - Privado para 4 a 8 personas</option>
+          <option value="ventana">🪟 Zona Ventana - Romántica</option>
+          <option value="barra">🍸 Barra - Para grupos pequeños</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-full">RESERVAR MESA</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2024 La Trattoria Italiana. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('reservaForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("¡Reserva enviada con éxito! Te contactaremos pronto para confirmar.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - La Trattoria</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-contacto">
+  <header>
+    <div class="logo">La Trattoria <span>ITALIANA</span></div>
+    <nav>
+      <a href="index.html">INICIO</a>
+      <a href="menu.html">MENÚ</a>
+      <a href="reservas.html">RESERVAS</a>
+      <a href="contacto.html" class="active">CONTACTO</a>
+    </nav>
+    <a href="login.html" class="btn-login">LOGIN</a>
+  </header>
+
+  <main class="cuadro-contacto">
+    <h2>CONTÁCTANOS</h2>
+    <div class="contacto-grid">
+      <section>
+        <p>Estamos aquí para ayudarte. Escríbenos, llámanos o visítanos. Será un placer atenderte.</p>
+        <div class="info-item">📍 Calle 123, Col. Centro, San Salvador, El Salvador</div>
+        <div class="info-item">📞 +503 1234 5678</div>
+        <div class="info-item">✉️ info@latrattoria.com</div>
+        <div class="info-item">🕒 Lun - Dom: 12:00 pm - 11:00 pm</div>
+        
+        <form action="#" method="POST" id="contactoForm">
+          <div class="form-group">
+            <input type="text" name="nombre" placeholder="Nombre" required>
+          </div>
+          <div class="form-group">
+            <input type="email" name="correo" placeholder="Correo electrónico" required>
+          </div>
+          <div class="form-group">
+            <input type="text" name="asunto" placeholder="Asunto" required>
+          </div>
+          <div class="form-group">
+            <textarea name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-full">ENVIAR MENSAJE</button>
+        </form>
+      </section>
+      <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.5!2d-89.2!3d13.7!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQyJzAwLjAiTiA4OcKwMTInMDAuMCJX!5e0!3m2!1ses!2ssv!4v123" title="Ubicación de La Trattoria"></iframe>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2024 La Trattoria Italiana. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('contactoForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert("¡Mensaje enviado! Te responderemos pronto.");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
